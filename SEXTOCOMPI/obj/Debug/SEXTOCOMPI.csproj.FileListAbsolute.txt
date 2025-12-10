@@ -1,0 +1,7 @@
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\bin\Debug\SEXTOCOMPI.exe.config
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\bin\Debug\SEXTOCOMPI.exe
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\bin\Debug\SEXTOCOMPI.pdb
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\obj\Debug\SEXTOCOMPI.csproj.AssemblyReference.cache
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\obj\Debug\SEXTOCOMPI.csproj.CoreCompileInputs.cache
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\obj\Debug\SEXTOCOMPI.exe
+C:\Users\Mara Avalos\Lenguajes e interfaces\SEXTOCOMPI\obj\Debug\SEXTOCOMPI.pdb
